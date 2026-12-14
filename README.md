@@ -309,11 +309,9 @@ npm install
 npm run dev
 ```
 
-Visit `http://localhost:5173` to access the full BrandGuard platform.
-
----
+visit https://frontend-psi-self-29.vercel.app/ 
 
 ## 📄 License & Attribution
 
-Built with ❤️ by **Akash Rajput** for the **Inkloom AI Hackathon 2026**.  
+Built with ❤️ by **Akash Rajput** .  
 Licensed under the [MIT License](LICENSE).
