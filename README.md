@@ -1,6 +1,5 @@
 # BrandGuard — Intelligent Brand Governance Platform
 
-[![Inkloom AI Hackathon](https://img.shields.io/badge/Hackathon-Inkloom%20Round%203%20Complete-0fa3a3?style=for-the-badge)](https://github.com/akashrajput78616-maker/BrandGuard-AI-Integration)
 [![React](https://img.shields.io/badge/Frontend-React%2018%20%7C%20Vite%205-61dafb?style=for-the-badge&logo=react)](https://react.dev/)
 [![FastAPI](https://img.shields.io/badge/Backend-FastAPI-009688?style=for-the-badge&logo=fastapi)](https://fastapi.tiangolo.com/)
 [![Google Gemini](https://img.shields.io/badge/AI%20Engine-Gemini%202.5%20%2F%203.8%20Flash-4285F4?style=for-the-badge&logo=google)](https://ai.google.dev/)
@@ -72,7 +71,7 @@ flowchart TD
 
 ---
 
-## ✨ Round 2 Completed Features
+## ✨ Features
 
 ### Feature 1: RAG-Powered Knowledge Base & Document Ingestion
 * **Document Ingestion:** Drag-and-drop ingestion of enterprise brand guideline documents in **PDF** (`pypdf`) and **DOCX** (`python-docx`).
